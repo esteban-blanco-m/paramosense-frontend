@@ -1,3 +1,5 @@
+> **Este repositorio se movió a [esteban-blanco-m/paramosense](https://github.com/esteban-blanco-m/paramosense)**, que reúne frontend y backend con todo su historial.
+
 # 💧🏔️ ParamoSense - Sistema de Monitoreo Hídrico
 
 ParamoSense es una plataforma web desarrollada con Angular y Node.js que permite monitorear en tiempo real el estado de fuentes hídricas y páramos mediante simulación de sensores IoT.
